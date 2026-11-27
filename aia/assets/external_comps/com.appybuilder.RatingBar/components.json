@@ -1,0 +1,82 @@
+[{
+ "categoryString": "EXTENSION",
+ "nonVisible": "true",
+ "iconName": "http://www.appybuilder.com/extensions/icons/extensionIcon.png",
+ "methods": [{
+  "deprecated": "false",
+  "name": "CreateRatingBar",
+  "description": "Creates a RatingBar and places it in horizontalArrangement. Change background color as needed",
+  "params": [{
+   "name": "horizontalArrangement",
+   "type": "component"
+  }]
+ }],
+ "blockProperties": [
+  {
+   "rw": "read-write",
+   "deprecated": "false",
+   "name": "NumStars",
+   "description": "Set the the number of stars to be displayed",
+   "type": "number"
+  },
+  {
+   "rw": "write-only",
+   "deprecated": "false",
+   "name": "Rating",
+   "description": "Sets the initial rating (the number of stars filled).",
+   "type": "number"
+  },
+  {
+   "rw": "write-only",
+   "deprecated": "false",
+   "name": "StarColor",
+   "description": "Sets the color of the stars. ",
+   "type": "number"
+  },
+  {
+   "rw": "read-write",
+   "deprecated": "false",
+   "name": "StepSize",
+   "description": "Sets the step size (granularity) of this rating bar",
+   "type": "number"
+  }
+ ],
+ "helpUrl": "",
+ "type": "com.appybuilder.RatingBar.RatingBar",
+ "version": "1",
+ "external": "true",
+ "showOnPalette": "true",
+ "name": "RatingBar",
+ "helpString": "Join AppyBuilder Community at <a href=\"http://Community.AppyBuilder.com\" target=\"ab\">http://Community.AppyBuilder.com<\/a> <p>RatingBar is a component that shows a rating in stars. <p>The user can touch/drag or use arrow keys to set the rating when using the default size RatingBar.",
+ "properties": [
+  {
+   "defaultValue": "5",
+   "name": "NumStars",
+   "editorType": "integer"
+  },
+  {
+   "defaultValue": "1",
+   "name": "Rating",
+   "editorType": "integer"
+  },
+  {
+   "defaultValue": "&HFF00FFFF",
+   "name": "StarColor",
+   "editorType": "color"
+  },
+  {
+   "defaultValue": "1",
+   "name": "StepSize",
+   "editorType": "integer"
+  }
+ ],
+ "events": [{
+  "deprecated": "false",
+  "name": "AfterSelecting",
+  "description": "Event that occurs as user selects a rating",
+  "params": [{
+   "name": "rating",
+   "type": "number"
+  }]
+ }]
+}]

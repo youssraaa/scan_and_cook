@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu"],"YaVersion":"231","Source":"Form","Properties":{"$Name":"map","$Type":"Form","$Version":"31","ActionBar":"True","AlignHorizontal":"3","AppName":"ScanAndCook","BackgroundColor":"&HFFE3A777","Title":"map","Uuid":"0","$Components":[{"$Name":"WebViewer1","$Type":"WebViewer","$Version":"10","Uuid":"909403544"},{"$Name":"HorizontalArrangement1","$Type":"HorizontalArrangement","$Version":"4","AlignHorizontal":"3","AlignVertical":"2","Width":"-2","Uuid":"-2037169882","$Components":[{"$Name":"Button1","$Type":"Button","$Version":"7","BackgroundColor":"&HFF959B74","FontBold":"True","Width":"-2","Text":"Retour","Uuid":"1792512323"},{"$Name":"Button2","$Type":"Button","$Version":"7","BackgroundColor":"&HFF959B74","FontBold":"True","Width":"-2","Text":"Nos Suggestions","Uuid":"-444798855"}]},{"$Name":"ActivityStarter1","$Type":"ActivityStarter","$Version":"6","Action":"android.intent.action.VIEW","Uuid":"1353512453"}]}}
+|#
